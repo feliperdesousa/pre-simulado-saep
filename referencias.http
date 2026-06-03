@@ -1,0 +1,45 @@
+###
+
+GET http://localhost:3000/ingredientes
+###
+
+GET http://localhost:3000/ingredientes/custo-total
+
+
+
+
+###
+
+GET http://localhost:3000/ingredientes/filtrar?categoria=Doces
+###
+
+GET http://localhost:3000/ingredientes/filtrar?categoria=Massas
+###
+
+GET http://localhost:3000/ingredientes/filtrar?categoria=Laticínios
+
+
+
+
+###
+
+POST  http://localhost:3000/ingredientes
+Content-Type: application/json
+
+{
+  "nome": "Chocolate",
+  "quantidade": 10,
+  "valor_unitario": 30.00,
+  "categoria": "Doces"
+}
+
+
+###
+
+POST  http://localhost:3000/ingredientes/adicionar-estoque
+Content-Type: application/json
+
+{
+  "nome": "Chocolate",
+  "quantidade": 50
+}
